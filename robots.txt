@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jgarage.jglapps.com/sitemap.xml
