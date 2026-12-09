@@ -1,7 +1,7 @@
 /* Sitio de J Garage. Misma línea visual que jplus2.com: tipografía grande, bandas a todo el ancho y
    tarjetas redondeadas. Los colores siguen el modo claro u oscuro del visitante; el azul es el de la app. */
 :root {
-  --bg: #ffffff; --bg-alt: #f5f5f7; --card: #ffffff; --text: #1d1d1f; --muted: #6e6e73;
+  --bg: #ffffff; --bg-alt: #f5f5f7; --card: #ffffff; --text: #1d1d1f; --muted: #636366;
   --line: rgba(0, 0, 0, 0.1); --accent: #0c56a4; --btn: #0c56a4; --btn-text: #ffffff;
   --nav-bg: rgba(255, 255, 255, 0.8); --shadow: 0 30px 70px -24px rgba(10, 35, 75, 0.38);
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
